@@ -261,7 +261,7 @@ class Sidebar(QFrame):
         self.bar.setObjectName("navBar")
         v.addWidget(self.nav, 1)
 
-        footer = QLabel(f"Media Hub • {version}")
+        footer = QLabel(f"UnifySuite • {version}")
         footer.setStyleSheet(f"color:{T.MUTED}; font-size:8pt; padding:14px 20px;")
         v.addWidget(footer)
 

@@ -1,1 +1,1 @@
-"""UI package for MediaHub-StreamStudio."""
+"""UI package for UnifySuite-StreamStudio."""

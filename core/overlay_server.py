@@ -449,7 +449,7 @@ AUTH_CALLBACK_HTML = """<!DOCTYPE html>
 </head>
 <body>
   <div class="card">
-    <div class="badge">MEDIAHUB • STREAMSTUDIO</div>
+    <div class="badge">UNIFYSUITE • STREAMSTUDIO</div>
     <h1 id="title">Vinculando cuenta de Twitch…</h1>
     <p id="desc">Estamos enviando tu sesión de forma segura a la aplicación de escritorio StreamStudio.</p>
     <div id="statusBox" class="status">Procesando autorización OAuth 2.0…</div>

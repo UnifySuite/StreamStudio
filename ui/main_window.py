@@ -110,7 +110,7 @@ class StreamStudioWindow(QMainWindow):
         self.resize(1280, 820)
         self.setMinimumSize(1080, 700)
         self._base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-        icon = os.path.join(self._base_dir, "assets", "hub", "Media-Hub.ico")
+        icon = os.path.join(self._base_dir, "assets", "hub", "UnifySuite.ico")
         if os.path.isfile(icon):
             self.setWindowIcon(QIcon(icon))
 

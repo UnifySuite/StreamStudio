@@ -1,7 +1,7 @@
 """
 core/storage.py
 ───────────────
-Almacenamiento persistente local para MediaHub-StreamStudio (~/.mediahub/streamstudio_data.json).
+Almacenamiento persistente local para UnifySuite-StreamStudio (~/.unifysuite/streamstudio_data.json).
 Guarda configuración de cuenta real de Twitch (OAuth, Client ID, Clave de Transmisión, metadatos Helix),
 overlays OBS, perfiles de voz IA, recompensas de puntos del canal e historial de eventos/analíticas.
 """
@@ -95,7 +95,7 @@ DEFAULT_DATA = {
 class StorageManager:
     def __init__(self):
         home = os.environ.get("USERPROFILE") or os.path.expanduser("~")
-        self.base_dir = os.path.join(home, ".mediahub")
+        self.base_dir = os.path.join(home, ".unifysuite")
         os.makedirs(self.base_dir, exist_ok=True)
         self.file_path = os.path.join(self.base_dir, "streamstudio_data.json")
         self.data = self._load()

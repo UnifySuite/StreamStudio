@@ -1,6 +1,6 @@
-# MediaHub-StreamStudio
+# UnifySuite-StreamStudio
 
-Suite integral **Local-First** para Streamers de **Twitch**, integrada en el ecosistema **Media Hub**. Ofrece alertas en tiempo real, overlays transparentes para **OBS Studio**, lectura de **Puntos del Canal con Voces IA (TTS)**, moderación inteligente y analíticas de sesión sin depender de suscripciones en la nube.
+Suite integral **Local-First** para Streamers de **Twitch**, integrada en el ecosistema **UnifySuite**. Ofrece alertas en tiempo real, overlays transparentes para **OBS Studio**, lectura de **Puntos del Canal con Voces IA (TTS)**, moderación inteligente y analíticas de sesión sin depender de suscripciones en la nube.
 
 ## Características Principales
 - **Servidor Local de Overlays para OBS (`http://127.0.0.1:8899`):** Fuentes de navegador (*Browser Sources*) listas para copiar y pegar en OBS Studio (`/overlay`, `/chat`, `/goals`) con animaciones modernas, efectos de sonido WebAudio y temas personalizables.

@@ -1,1 +1,1 @@
-"""Core modules for MediaHub-StreamStudio."""
+"""Core modules for UnifySuite-StreamStudio."""

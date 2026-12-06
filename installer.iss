@@ -1,8 +1,8 @@
-﻿; Script de Inno Setup para StreamStudio (Media Hub)
+﻿; Script de Inno Setup para StreamStudio (UnifySuite)
 #define MyAppName "StreamStudio"
 #define MyAppVersion "1.0.0"
-#define MyAppPublisher "Media Hub (Alan Dave)"
-#define MyAppURL "https://github.com/Media-Hub-Site/StreamStudio"
+#define MyAppPublisher "UnifySuite (Alan Dave)"
+#define MyAppURL "https://github.com/UnifySuite/StreamStudio"
 #define MyAppExeName "StreamStudio.exe"
 
 [Setup]
@@ -23,8 +23,8 @@ PrivilegesRequired=admin
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir=Output
-OutputBaseFilename=MediaHub-StreamStudio-Setup
-SetupIconFile=assets\hub\Media-Hub.ico
+OutputBaseFilename=UnifySuite-StreamStudio-Setup
+SetupIconFile=assets\hub\UnifySuite.ico
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern

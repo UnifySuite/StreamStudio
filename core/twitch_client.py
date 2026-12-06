@@ -1,7 +1,7 @@
 """
 core/twitch_client.py
 ─────────────────────
-Integración real con Twitch para MediaHub-StreamStudio:
+Integración real con Twitch para UnifySuite-StreamStudio:
 1. TwitchHelixClient:
    - Validación OAuth 2.0 real contra https://id.twitch.tv/oauth2/validate (autodescubre client_id, user_id, login y scopes).
    - Consultas reales a Twitch Helix API (/helix/users, /helix/channels, /helix/streams, /helix/channels/followers, /helix/streams/key).

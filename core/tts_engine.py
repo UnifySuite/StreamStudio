@@ -1,7 +1,7 @@
 """
 core/tts_engine.py
 ──────────────────
-Motor de Voces IA y moderación SafeStream Guard para MediaHub-StreamStudio.
+Motor de Voces IA y moderación SafeStream Guard para UnifySuite-StreamStudio.
 Permite sintetizar voz localmente en Windows sin requerir API Keys externas,
 aplicando perfiles de entonación (Personas IA) y filtrando palabras prohibidas o enlaces.
 """
