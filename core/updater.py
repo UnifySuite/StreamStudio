@@ -37,8 +37,8 @@ APP_NAME = 'StreamStudio'
 APP_ID = 'streamstudio'
 GITHUB_REPO = 'UnifySuite/StreamStudio'
 DEFAULT_VERSION = '1.2.1'
-FALLBACK_SETUP_ASSET = 'UnifySuite-StreamStudio-Setup.exe'
-FALLBACK_ZIP_ASSET = 'UnifySuite-StreamStudio.zip'
+FALLBACK_SETUP_ASSET = 'StreamStudio-Setup.exe'
+FALLBACK_ZIP_ASSET = 'StreamStudio.zip'
 EXCLUDED_ASSETS = ()
 
 API_URL = f"https://api.github.com/repos/{GITHUB_REPO}/releases/latest"

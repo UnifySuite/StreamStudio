@@ -1,4 +1,4 @@
-name: Build and Release UnifySuite-StreamStudio
+name: Build and Release StreamStudio
 
 on:
   push:
@@ -68,7 +68,7 @@ jobs:
 
       - name: Compress Build to ZIP
         run: |
-          Compress-Archive -Path "dist\StreamStudio\*" -DestinationPath "UnifySuite-StreamStudio.zip" -Force
+          Compress-Archive -Path "dist\StreamStudio\*" -DestinationPath "StreamStudio.zip" -Force
 
       - name: Update Inno Setup AppVersion
         shell: pwsh
@@ -90,10 +90,10 @@ jobs:
           UNIFYSUITE_CERT_BASE64: ${{ secrets.UNIFYSUITE_CERT_BASE64 || secrets.MEDIAHUB_CERT_BASE64 }}
           UNIFYSUITE_CERT_PASSWORD: ${{ secrets.UNIFYSUITE_CERT_PASSWORD || secrets.MEDIAHUB_CERT_PASSWORD }}
         run: |
-          if (Test-Path "Output\UnifySuite-StreamStudio-Setup.exe") {
-            .\scripts\sign_binary.ps1 -FilePath "Output\UnifySuite-StreamStudio-Setup.exe"
+          if (Test-Path "Output\StreamStudio-Setup.exe") {
+            .\scripts\sign_binary.ps1 -FilePath "Output\StreamStudio-Setup.exe"
           } else {
-            Write-Error "No se encontró el instalador a firmar: Output\UnifySuite-StreamStudio-Setup.exe"
+            Write-Error "No se encontró el instalador a firmar: Output\StreamStudio-Setup.exe"
             exit 1
           }
 
@@ -101,10 +101,10 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.tag_name.outputs.TAG }}
-          name: "UnifySuite-StreamStudio ${{ steps.tag_name.outputs.TAG }}"
+          name: "StreamStudio ${{ steps.tag_name.outputs.TAG }}"
           files: |
-            UnifySuite-StreamStudio.zip
-            Output/UnifySuite-StreamStudio-Setup.exe
+            StreamStudio.zip
+            Output/StreamStudio-Setup.exe
           draft: false
           prerelease: false
         env:
